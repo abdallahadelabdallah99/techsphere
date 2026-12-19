@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>TechSphere | Premium Technology & Electronics</title>
+
+    <meta name="description"
+          content="Explore TechSphere's premium smartphones, laptops, wireless headphones and smart home devices. Discover and compare technology designed around you.">
+
+    <meta name="author" content="TechSphere">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <meta property="og:title"
+          content="TechSphere - Technology. Beautifully Simplified.">
+
+    <meta property="og:description"
+          content="Discover premium technology designed around you.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="/src/style.css">
+
+</head>
+
+
+<body>
+<a href="#store" class="skip-link">
+    Skip to main content
+</a>
+    <!-- Navigation Bar -->
+
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            
+<a href="index.html" class="logo">TechSphere.</a>
+
+<button
+    class="menu-toggle"
+    id="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="nav-links"
+    type="button"
+>
+    <span></span>
+    <span></span>
+</button>
+
+<ul class="nav-links" id="nav-links">
+
+                <li><a href="#store">Store</a></li>
+                <li><a href="#laptops">Laptops</a></li>
+                <li><a href="#phones">Phones</a></li>
+                <li><a href="#audio">Audio</a></li>
+                <li><a href="#smart-home">Smart Home</a></li>
+                <li><a href="comparison.html">Compare</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    
+<main id="store">
+
+    <!-- Smartphone Hero Section -->
+
+    <section class="hero hero-phone" id="phones">
+
+        <div class="hero-content">
+
+            <h1>SpherePhone X</h1>
+
+            <p>Innovation in your hands.</p>
+
+            <div class="hero-buttons">
+
+                <a href="product.html?product=spherephone-x" class="btn btn-primary">
+                Learn more
+                </a>
+
+                <a href="comparison.html" class="btn btn-outline">
+                    Compare
+                </a>
+
+            </div>
+
+        </div>
+        </div>
+
+        <img
+            src="/images/spherephone-x.png"
+            alt="SpherePhone X in silver titanium, front and rear view"
+            class="hero-image"
+            width="1728"
+            height="864"
+            fetchpriority="high"
+        >
+
+    </section>
+
+<!-- Laptop Hero Section -->
+
+<section class="hero hero-laptop" id="laptops">
+
+    <div class="hero-content">
+
+        <h2>SphereBook Pro</h2>
+
+        <p>Built to go beyond.</p>
+
+        <div class="hero-buttons">
+
+            <a href="product.html?product=spherebook-pro" class="btn btn-primary">
+                Learn more
+            </a>
+
+            <a href="comparison.html" class="btn btn-outline">
+                Compare
+            </a>
+
+        </div>
+
+    </div>
+
+    <img
+        src="/images/spherebook-pro.jpg"
+        alt="SphereBook Pro laptop with a vibrant blue display"
+        class="laptop-image"
+        width="1248"
+        height="1248"
+        loading="lazy"
+    >
+
+</section>
+
+<!-- Two-Column Product Grid -->
+
+<section class="product-grid" aria-label="Featured products">
+
+    <!-- Audio Product -->
+
+    <article class="product-tile tile-audio" id="audio">
+
+        <div class="tile-content">
+
+            <h2>SphereAudio</h2>
+
+            <p>Sound without limits.</p>
+
+            <div class="hero-buttons">
+
+                <a href="product.html?product=sphereaudio" class="btn btn-primary">
+                    Learn more
+                </a>
+
+                <a href="comparison.html" class="btn btn-outline">
+                    Compare
+                </a>
+
+            </div>
+
+        </div>
+
+        <img
+            src="/images/sphereaudio.jpg"
+            alt="SphereAudio premium wireless headphones"
+            class="tile-image"
+            loading="lazy"
+        >
+
+    </article>
+
+    <!-- Smart Home Product -->
+
+    <article class="product-tile tile-home" id="smart-home">
+
+        <div class="tile-content">
+
+            <h2>SphereHome</h2>
+
+            <p>A smarter way to live.</p>
+
+            <div class="hero-buttons">
+
+                <a href="product.html?product=spherehome" class="btn btn-primary">
+                    Learn more
+                </a>
+
+                <a href="comparison.html" class="btn btn-outline">
+                    Compare
+                </a>
+
+            </div>
+
+        </div>
+
+        <img
+            src="/images/spherehome.jpg"
+            alt="SphereHome smart wireless speaker"
+            class="tile-image"
+            loading="lazy"
+        >
+
+    </article>
+
+</section>
+
+<!-- Explore Products Section -->
+
+<section class="explore-section" id="products">
+
+    <div class="explore-heading">
+
+        <h2>Explore the lineup.</h2>
+
+        <p>Find the technology that's right for you.</p>
+
+    </div>
+
+    <div class="explore-grid" id="product-list">
+        <!-- JavaScript will generate product cards here -->
+    </div>
+
+</section>
+
+<!-- Newsletter Section -->
+
+<section class="newsletter-section" id="newsletter">
+
+    <div class="newsletter-content">
+
+        <h2>Stay ahead of what's next.</h2>
+
+        <p>
+            Be the first to discover new products,
+            exclusive offers and the latest innovations
+            from TechSphere.
+        </p>
+
+        <form id="newsletter-form" novalidate>
+
+            <div class="newsletter-fields">
+
+                <label for="newsletter-email"
+                       class="visually-hidden">
+                    Email address
+                </label>
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    aria-describedby="newsletter-message"
+                    required
+                >
+
+                <button type="submit" class="btn btn-primary">
+                    Subscribe
+                </button>
+
+            </div>
+
+            <p id="newsletter-message"
+               role="status"
+               aria-live="polite"></p>
+
+        </form>
+
+        <span class="newsletter-note">
+            No spam. Just the technology you love.
+        </span>
+
+    </div>
+
+</section>
+
+</main>        
+    </section>
+
+</main>
+
+
+<!-- Website Footer -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <p class="footer-intro">
+            Discover premium technology designed
+            to improve your everyday life.
+        </p>
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <h2>Shop and Explore</h2>
+
+                <a href="#store">Store</a>
+                <a href="#phones">SpherePhone X</a>
+                <a href="#laptops">SphereBook Pro</a>
+                <a href="#audio">SphereAudio</a>
+                <a href="#smart-home">SphereHome</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h2>Discover</h2>
+
+                <a href="#products">Explore the lineup</a>
+                <a href="comparison.html">Compare products</a>
+                <a href="#newsletter">Newsletter</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h2>About TechSphere</h2>
+
+                <p>Technology. Beautifully simplified.</p>
+                <p>Designed around you.</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Copyright &copy; 2026 TechSphere.
+                All rights reserved.
+            </p>
+
+            <a href="#store">Back to top &uarr;</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

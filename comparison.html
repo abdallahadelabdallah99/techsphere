@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Compare Products | TechSphere</title>
+
+    <meta name="description"
+          content="Compare TechSphere smartphones, laptops, headphones and smart home devices side by side. Explore prices, features and technical specifications.">
+
+    <meta name="author" content="TechSphere">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <meta property="og:title"
+          content="Compare Products | TechSphere">
+
+    <meta property="og:description"
+          content="Find the technology that's right for you with our interactive product comparison.">
+
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="/src/style.css">
+
+</head>
+
+<body>
+<a href="#comparison-main" class="skip-link">
+    Skip to main content
+</a>
+    <!-- Navigation Bar -->
+
+    <header class="header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+           
+<a href="index.html" class="logo">TechSphere.</a>
+
+<button
+    class="menu-toggle"
+    id="menu-toggle"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="nav-links"
+    type="button"
+>
+    <span></span>
+    <span></span>
+</button>
+
+<ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html#store">Store</a></li>
+                <li><a href="index.html#laptops">Laptops</a></li>
+                <li><a href="index.html#phones">Phones</a></li>
+                <li><a href="index.html#audio">Audio</a></li>
+                <li><a href="index.html#smart-home">Smart Home</a></li>
+                <li><a href="comparison.html" aria-current="page">Compare</a></li>
+                <li><a href="index.html#newsletter">Newsletter</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Comparison Page -->
+
+    <main class="comparison-page" id="comparison-main">
+
+        <section class="comparison-heading">
+
+            <h1>Compare our products.</h1>
+
+            <p>Find the technology that's right for you.</p>
+
+            <a href="index.html#products" class="back-link">
+                Explore all products &rsaquo;
+            </a>
+
+        </section>
+
+        <!-- Product Selection -->
+
+        <section class="comparison-container"
+                 aria-label="Product comparison">
+
+
+<!-- Comparison Categories -->
+
+<div class="comparison-categories"
+     role="group"
+     aria-label="Choose product category">
+
+    <button class="category-btn active"
+            data-group="phones"
+            aria-pressed="true"
+            type="button">
+        Phones
+    </button>
+
+    <button class="category-btn"
+            data-group="laptops"
+            aria-pressed="false"
+            type="button">
+        Laptops
+    </button>
+
+    <button class="category-btn"
+            data-group="audio"
+            aria-pressed="false"
+            type="button">
+        Audio
+    </button>
+
+    <button class="category-btn"
+            data-group="watches"
+            aria-pressed="false"
+            type="button">
+        Watches
+    </button>
+
+    <button class="category-btn"
+            data-group="tablets"
+            aria-pressed="false"
+            type="button">
+        Tablets
+    </button>
+
+    <button class="category-btn"
+            data-group="monitors"
+            aria-pressed="false"
+            type="button">
+        Monitors
+    </button>
+
+    <button class="category-btn"
+            data-group="smart-home"
+            aria-pressed="false"
+            type="button">
+        Smart Home
+    </button>
+
+</div>
+<div class="comparison-grid">
+                    <!-- First Product -->
+
+                <div class="comparison-product">
+
+                    <label for="product-one">
+                        Choose your first product
+                    </label>
+
+                    <select id="product-one"></select>
+
+                    <div id="comparison-one"
+                         class="comparison-details"></div>
+
+                </div>
+
+                <!-- Second Product -->
+
+                <div class="comparison-product">
+
+                    <label for="product-two">
+                        Choose your second product
+                    </label>
+
+                    <select id="product-two"></select>
+
+                    <div id="comparison-two"
+                         class="comparison-details"></div>
+
+                </div>
+
+            </div>
+
+            <!-- Product Specifications -->
+
+            <section class="specifications-section">
+
+                <h2>Tech specs.</h2>
+
+                <div id="comparison-specs"></div>
+
+            </section>
+
+            <p id="comparison-status"
+               class="visually-hidden"
+               role="status"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+   
+<!-- Website Footer -->
+
+<footer class="site-footer">
+
+    <div class="footer-container">
+
+        <p class="footer-intro">
+            Discover premium technology designed
+            to improve your everyday life.
+        </p>
+
+        <div class="footer-grid">
+
+            <div class="footer-column">
+
+                <h2>Shop and Explore</h2>
+
+                <a href="index.html#store">Store</a>
+                <a href="index.html#phones">SpherePhone X</a>
+                <a href="index.html#laptops">SphereBook Pro</a>
+                <a href="index.html#audio">SphereAudio</a>
+                <a href="index.html#smart-home">SphereHome</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h2>Discover</h2>
+
+                <a href="index.html#products">Explore the lineup</a>
+                <a href="comparison.html">Compare products</a>
+                <a href="index.html#newsletter">Newsletter</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h2>About TechSphere</h2>
+
+                <p>Technology. Beautifully simplified.</p>
+                <p>Designed around you.</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                Copyright &copy; 2026 TechSphere.
+                All rights reserved.
+            </p>
+
+            <a href="index.html">Back to Store &rsaquo;</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>

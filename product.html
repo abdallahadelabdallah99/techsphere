@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore TechSphere product features, photographs and detailed technical specifications.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <title>Product Details | TechSphere</title>
+
+    <link rel="stylesheet" href="/src/style.css">
+
+</head>
+
+<body>
+
+    <a href="#product-main" class="skip-link">
+        Skip to main content
+    </a>
+
+    <!-- Navigation Bar -->
+
+    <header class="header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">TechSphere.</a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+                type="button"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#store">Store</a></li>
+                <li><a href="index.html#laptops">Laptops</a></li>
+                <li><a href="index.html#phones">Phones</a></li>
+                <li><a href="index.html#audio">Audio</a></li>
+                <li><a href="index.html#smart-home">Smart Home</a></li>
+                <li><a href="comparison.html">Compare</a></li>
+                <li><a href="index.html#newsletter">Newsletter</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Product Details -->
+
+    <main class="product-page" id="product-main">
+
+        <div class="product-page-container">
+
+            <a href="index.html#products" class="product-back-link">
+                &lsaquo; Explore all products
+            </a>
+
+            <!-- Product Title -->
+
+            <div class="product-page-heading">
+
+                <p id="detail-category"></p>
+
+                <h1 id="detail-name">Product details</h1>
+
+            </div>
+
+            <!-- Product Gallery and Information -->
+
+            <section class="product-detail-grid"
+                     aria-label="Product overview">
+
+                <!-- Image Gallery -->
+
+                <div class="product-gallery">
+
+                    <div class="gallery-main">
+
+                        <img
+                            id="gallery-image"
+                            src="/images/spherephone-x.png"
+                            alt="SpherePhone X"
+                        >
+
+                        <button
+                            class="gallery-arrow gallery-prev"
+                            id="gallery-prev"
+                            aria-label="Previous image"
+                            type="button"
+                            hidden
+                        >
+                            &#10094;
+                        </button>
+
+                        <button
+                            class="gallery-arrow gallery-next"
+                            id="gallery-next"
+                            aria-label="Next image"
+                            type="button"
+                            hidden
+                        >
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                    <div class="gallery-thumbnails"
+                         id="gallery-thumbnails"></div>
+
+                    <p class="gallery-counter"
+                       id="gallery-counter"
+                       role="status"></p>
+
+                </div>
+
+                <!-- Product Information -->
+
+                <div class="product-information">
+
+    <h2 id="detail-description"></h2>
+
+    <p class="detail-price" id="detail-price"></p>
+
+    <div class="product-colors" id="product-colors" hidden>
+
+        <h3>Available colors</h3>
+
+        <div class="color-options"
+             id="color-options"
+             role="group"
+             aria-label="Choose product color">
+        </div>
+
+        <p class="selected-color"
+           id="selected-color"
+           aria-live="polite">
+        </p>
+
+    </div>
+
+                    <div class="product-highlights">
+
+                        <h3>Product highlights</h3>
+
+                        <ul id="detail-highlights"></ul>
+
+                    </div>
+
+                    <a href="comparison.html"
+                       class="btn btn-primary detail-compare"
+                       id="detail-compare">
+                        Compare products
+                    </a>
+
+                </div>
+
+            </section>
+
+            <!-- Technical Specifications -->
+
+            <section class="detail-specifications">
+
+                <h2>Technical specifications.</h2>
+
+                <dl id="detail-specs"></dl>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Website Footer -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <p class="footer-intro">
+                Discover premium technology designed
+                to improve your everyday life.
+            </p>
+
+            <div class="footer-grid">
+
+                <div class="footer-column">
+
+                    <h2>Shop and Explore</h2>
+
+                    <a href="index.html#store">Store</a>
+                    <a href="index.html#phones">Phones</a>
+                    <a href="index.html#laptops">Laptops</a>
+                    <a href="index.html#audio">Audio</a>
+                    <a href="index.html#smart-home">Smart Home</a>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h2>Discover</h2>
+
+                    <a href="index.html#products">Explore the lineup</a>
+                    <a href="comparison.html">Compare products</a>
+                    <a href="index.html#newsletter">Newsletter</a>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h2>About TechSphere</h2>
+
+                    <p>Technology. Beautifully simplified.</p>
+                    <p>Designed around you.</p>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p>
+                    Copyright &copy; 2026 TechSphere.
+                    All rights reserved.
+                </p>
+
+                <a href="index.html">Back to Store &rsaquo;</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>
